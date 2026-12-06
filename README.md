@@ -1,5 +1,7 @@
 # Yikun Bai
 
+**Founder and maintainer of [GeoGen-AI](https://github.com/geogen-ai)**, an open-source organization for geometric generative modeling and optimal transport (accelerated OT solvers, Lie-group MeanFlow, JKO-GRPO).
+
 I am an AI researcher focused on developing principled machine learning methods with strong empirical utility. My interests span generative modeling, reinforcement learning, and geometry-aware learning, with an emphasis on rigorous formulation and practical impact.
 
 ## Research Interests
